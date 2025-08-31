@@ -1,0 +1,138 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* dark overlay */
+  padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--color-bg-light);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.subtitle {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-xs);
+  letter-spacing: 1px;
+  font-size: var(--font-size-sm);
+}
+
+h1 {
+  font-size: var(--font-size-xxl);
+  font-weight: var(--font-weight-extrabold);
+  line-height: 1.2;
+}
+
+.highlight {
+  color: var(--color-bg-light);
+}
+
+h2 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  margin: var(--spacing-sm) 0;
+}
+
+.desc {
+  margin: var(--spacing-sm) 0 var(--spacing-md);
+  font-size: var(--font-size-md);
+  line-height: 1.6;
+  color: var(--color-text-light);
+}
+
+.buttons {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.btn {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 2px solid var(--color-primary);
+  font-weight: var(--font-weight-bold);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.btn.primary {
+  background: var(--color-primary);
+  color: var(--color-bg-light);
+  border: none;
+}
+
+.btn.primary:hover {
+  background: var(--color-primary-dark);
+}
+
+.btn.outline {
+  background: transparent;
+  color: var(--color-bg-light);
+}
+
+.btn.outline:hover {
+  background: var(--color-primary);
+  color: var(--color-bg-light);
+}
+
+.social-icons {
+  position: absolute;
+  right: var(--spacing-lg);
+  top: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.social-icons a {
+  color: var(--color-bg-light);
+  font-size: 22px;
+  transition: var(--transition-fast);
+}
+
+.social-icons a:hover {
+  color: var(--color-primary);
+}
+
+.whatsapp-btn {
+  position: absolute;
+  bottom: var(--spacing-md);
+  right: var(--spacing-md);
+  background: var(--color-accent);
+  color: var(--color-bg-light);
+  font-size: 28px;
+  padding: var(--spacing-sm);
+  border-radius: var(--border-radius-round);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-md);
+}
+
+.whatsapp-btn:hover {
+  background: #1ebe5d; /* darker green for hover */
+}
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}

@@ -1,0 +1,15 @@
+@import './style/variable.css';
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+/* Global styles can go below */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--background-color);
+  color: var(--text-color);
+}

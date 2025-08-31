@@ -1,0 +1,75 @@
+:root {
+  /* Brand Colors */
+  --primary-color: #0FF1CE;
+  --secondary-color: #FF2D95;
+  --tertiary-color: #FFD700;
+  --quaternary-color: #6A0DAD;
+
+  /* Text Colors */
+  --text-color: #E0E0E0;
+  --text-muted: #AAAAAA;
+  --text-highlight: #00FF9C;
+  --text-inverse: #1A1A1A;
+
+  /* Backgrounds */
+  --background-color: #0B0C10;
+  --header-background: #1F1B24;
+  --footer-background: #161616;
+  --card-background: #1A1A1A;
+  --section-background: #121212;
+
+  /* Accent Colors */
+  --accent-color: #FF6EC7;
+  --accent-hover: #FF9AED;
+  --success-color: #00FF72;
+  --warning-color: #FFAB00;
+  --error-color: #FF1744;
+  --warm-accent: #FF8F00;
+  --additional-accent: #00B0FF;
+  --cool-accent: #7C4DFF;
+
+  /* Utility Colors */
+  --color-primary: #0FF1CE;
+  --color-primary-dark: #00BFA5;
+  --color-secondary: #FF2D95;
+  --color-text: #E0E0E0;
+  --color-text-light: #CCCCCC;
+  --color-bg-dark: #0B0C10;
+  --color-bg-light: #FFFFFF;
+  --color-accent: #FF6EC7;
+  --color-complement: #FFD700;
+  --color-neutral-light: #2C2C2C;
+  --color-neutral-dark: #0F0F0F;
+
+  /* Typography */
+  --font-family-base: "Poppins", sans-serif;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 32px;
+  --font-size-xxl: 48px;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --spacing-lg: 40px;
+  --spacing-xl: 80px;
+
+  /* Borders & Radius */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-round: 50%;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 6px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.6);
+  --shadow-lg: 0 6px 20px rgba(0,0,0,0.8);
+
+  /* Transition */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+}
